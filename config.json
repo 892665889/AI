@@ -1,0 +1,9 @@
+{
+  "api_key": "这里填你的api key",
+  "base_url": "你的 中转站地址",
+  "default_model": "gpt-image-2-1k",
+  "default_size": "1024x1024",
+  "default_quality": "standard",
+  "default_style": "vivid",
+  "default_output_dir": "./gpt-image-output"
+}
